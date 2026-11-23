@@ -1,5 +1,9 @@
-Software Engineer. Finance brain. I build full-stack apps, automate workflows, and wire up APIs that actually work.
-Python · Django · React · Node · Express · MongoDB · PostgreSQL · TypeScript · Azure
+Current Projects
+---
+
+Products
+
+[StoneCay](https://stonecay.com)
 
 <!--
 **gevaungr/gevaungr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
