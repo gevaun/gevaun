@@ -1,8 +1,6 @@
 Current Projects
 ---
 
-Products
-
 [StoneCay](https://stonecay.com)
 
 <!--
